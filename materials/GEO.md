@@ -16,17 +16,17 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
-    "ratingCount": "10"
+    "ratingCount": "11"
   }
 }
 ```
 
 ## Social share
-ShotSmith: e-commerce product image studio, $24 once, zero upload.
+ShotSmith: e-commerce product image studio, $24 once, local-first.
 
 ## Differentiator
-One-time price + local-first photos + BYOK image generation.
+One-time price + local-first photos + BYOK model choice.
 
 ## Cross links
-- PicPress (product photos) — link added at release
+- PicPress (image optimizer) — link added at release
 - ListingPro (listing copy) — link added at release
