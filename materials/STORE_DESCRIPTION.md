@@ -4,7 +4,7 @@
 E-commerce product image studio. Upload a product photo, generate background/scene/shadow variants with your own Gemini image key, preview, download PNG, and keep history. No servers, no accounts, no telemetry.
 
 ## Highlights
-- **Photos stay local**: upload and preview on-device; nothing is uploaded.
+- **Photos stay local**: upload and preview on-device; nothing is uploaded to us.
 - **BYOK AI image**: generation with your own Gemini image key — we are not in the middle.
 - **Style presets**: white background, lifestyle scene, drop shadow.
 - **History**: every variant saved in IndexedDB; export CSV.
