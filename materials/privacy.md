@@ -11,5 +11,8 @@ AI features (when enabled) use a bring-your-own-key model: requests go directly 
 ## Export
 Exported files (PNG/CSV) leave your device only when you choose to download or share them.
 
+## Costs
+Image generation is billed to you by the provider through your own key. The app itself is a one-time purchase.
+
 ## Changes
 If this policy changes, the updated version is published with the app.
