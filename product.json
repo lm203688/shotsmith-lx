@@ -2,51 +2,52 @@
   "name": "ShotSmith",
   "shortName": "ShotSmith",
   "tagline": "E-commerce product image studio",
-  "description": "Upload a product photo, generate e-commerce variants (white background, scene, drop shadow) with your own Gemini key, and download PNG. No servers, no accounts, no telemetry.",
+  "description": "Upload a product photo locally, then generate background/scene/shadow variants with your own Gemini image key. Preview variants, download PNG, and keep history. No servers, no accounts, no telemetry.",
   "theme": "#0ea5e9",
   "category": "Productivity",
   "price": "24",
   "currency": "USD",
   "platforms": ["PWA", "Microsoft Store"],
   "iconShape": "doc",
-  "free": { "text": "Manual variants (up to 5/month) + AI image generation (up to 20/month)", "aiLimit": "up to 20 AI images per month" },
+  "free": { "text": "Manual variants (up to 5/month) + AI image generation (up to 20/month)", "aiLimit": "up to 20 AI image generations per month" },
   "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
   "features": [
-    "Upload a product photo locally",
-    "Styles: white background, lifestyle scene, drop shadow",
-    "AI image generation with your own Gemini key",
-    "Preview + download PNG",
-    "Variant history in IndexedDB — your photos stay on your device",
+    "Upload a product photo locally (stays on your device; when you generate, only the current photo goes to your provider)",
+    "AI variants: white background, scene, shadow — your own Gemini image key",
+    "Preview multiple variants side by side",
+    "Download PNG at your chosen size",
+    "IndexedDB history of every variant",
     "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
   ],
   "facts": [
-    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
-    { "label": "AI", "value": "Bring-your-own-key Gemini (image endpoint) — we are not in the middle" },
-    { "label": "Export", "value": "PNG download + CSV" },
+    { "label": "Storage", "value": "Local by default (IndexedDB)" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini image — we are not in the middle" },
+    { "label": "Export", "value": "PNG + history CSV" },
     { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
     { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
   ],
   "comparison": {
-    "title": "ShotSmith vs AI image editors",
-    "headers": ["ShotSmith", "AI image editors"],
+    "title": "ShotSmith vs background-removal SaaS",
+    "headers": ["ShotSmith", "Background SaaS"],
     "rows": [
-      ["$24 once", "$60–200/month subscription"],
-      ["Your photos stay on your device", "Photos uploaded to their cloud"],
-      ["BYOK — bring your own Gemini key", "Locked to their model + credits"]
+      ["$24 once", "$9.99–19.99/month subscription"],
+      ["Photos stay on device", "Photos uploaded to their cloud"],
+      ["Choose your own model", "Fixed model + fixed styles"]
     ]
   },
   "faq": [
-    { "q": "Where are my photos stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and your photos stay on your device." },
-    { "q": "Does it use AI?", "a": "Yes — image generation with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "Where are my photos processed?", "a": "On your device for upload/preview; generation uses your own Gemini image key, so requests go directly from your browser to Google. We are not in the middle." },
+    { "q": "Does it cost extra to generate?", "a": "You pay the provider for image generation through your own key. The app is a one-time purchase, not a subscription." },
+    { "q": "Is there a free version?", "a": "Yes — manual variants (up to 5/month) and AI generation (up to 20/month) are free. Pro removes the limits." },
     { "q": "What does Pro cost?", "a": "$24 one-time, no subscription." }
   ],
-  "differentiator": "One-time price + local-first photos + BYOK image generation.",
-  "keywords": ["product photo", "ecommerce", "variant", "background", "png", "image", "local", "privacy", "ai image"],
+  "differentiator": "One-time price + local-first photos + BYOK model choice.",
+  "keywords": ["product photo", "background removal", "ecommerce", "image", "amazon", "etsy", "local", "privacy", "ai image"],
   "jsonldType": "SoftwareApplication",
-  "social": "ShotSmith: e-commerce product image studio, $24 once, zero upload.",
-  "ai": "Google Gemini (bring your own key)",
+  "social": "ShotSmith: e-commerce product image studio, $24 once, local-first.",
+  "ai": "Google Gemini image (bring your own key)",
   "crossLinks": [
-    { "name": "PicPress (product photos)", "url": "", "note": "link added at release" },
+    { "name": "PicPress (image optimizer)", "url": "", "note": "link added at release" },
     { "name": "ListingPro (listing copy)", "url": "", "note": "link added at release" }
   ]
 }
